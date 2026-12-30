@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+c_core/src/*.o
+c_core/libble_prov.so
+c_core/test_c_core
+c_core/test_c_core_asan
+outputs/demo_timeline.json
+*.tmp
+.DS_Store

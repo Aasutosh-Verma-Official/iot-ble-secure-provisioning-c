@@ -1,0 +1,338 @@
+{
+  "seed": 42,
+  "test_vectors": {
+    "fips_180_4_sha256": {
+      "passed": 4,
+      "total": 4
+    },
+    "rfc_4231_hmac_sha256": {
+      "passed": 6,
+      "total": 6
+    },
+    "rfc_5869_hkdf_sha256": {
+      "passed": 5,
+      "total": 5
+    },
+    "fips_197_aes128": {
+      "passed": 1,
+      "total": 1
+    },
+    "rfc_3610_nist_sp800_38c_aes_ccm": {
+      "passed": 13,
+      "total": 13
+    },
+    "rfc_7748_x25519": {
+      "passed": 11,
+      "total": 11
+    },
+    "python_hashlib_hmac_crosscheck": "exact_match"
+  },
+  "attacks": {
+    "matrix": [
+      {
+        "attack": "Replay (re-sent control frames)",
+        "total": 100,
+        "ours_blocked": 100,
+        "baseline_blocked": 0
+      },
+      {
+        "attack": "Bit-flip / Tamper (CCM integrity)",
+        "total": 100,
+        "ours_blocked": 100,
+        "baseline_blocked": 0
+      },
+      {
+        "attack": "Wrong setup code / Brute force",
+        "total": 100,
+        "ours_blocked": 100,
+        "baseline_blocked": 0
+      },
+      {
+        "attack": "MITM ephemeral key substitution",
+        "total": 50,
+        "ours_blocked": 50,
+        "baseline_blocked": 0
+      },
+      {
+        "attack": "Downgrade / Unauthenticated control",
+        "total": 50,
+        "ours_blocked": 50,
+        "baseline_blocked": 0
+      },
+      {
+        "attack": "Truncated / Oversized GATT fragments",
+        "total": 100,
+        "ours_blocked": 100,
+        "baseline_blocked": 0
+      }
+    ],
+    "lockout_triggered_at_attempt": 8,
+    "baseline_leaked_wifi_plaintext": true,
+    "session_resumption_ok": true,
+    "factory_reset_ok": true,
+    "flash_writes_commissioning": 5,
+    "flash_erases_after_reset": 4
+  },
+  "brute_force_analysis": {
+    "code_digits": 8,
+    "keyspace": 100000000,
+    "expected_attempts": 50000000,
+    "no_lockout_rate_per_s": 50.0,
+    "no_lockout_expected_days": 11.57,
+    "with_lockout_delay_s": 3600,
+    "with_lockout_expected_years": 5703.9,
+    "lockout_threshold_attempts": 8
+  },
+  "ble_link_commissioning": {
+    "mtu_23": [
+      {
+        "loss_pct": 0.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 450.0,
+        "p95_ms": 450.0,
+        "mean_retries": 0.0,
+        "mean_frames": 30.0
+      },
+      {
+        "loss_pct": 2.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 450.0,
+        "p95_ms": 510.0,
+        "mean_retries": 0.55,
+        "mean_frames": 30.6
+      },
+      {
+        "loss_pct": 5.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 495.0,
+        "p95_ms": 570.0,
+        "mean_retries": 1.59,
+        "mean_frames": 31.6
+      },
+      {
+        "loss_pct": 10.0,
+        "trials": 150,
+        "successes": 149,
+        "success_rate_pct": 99.33,
+        "median_ms": 540.0,
+        "p95_ms": 630.0,
+        "mean_retries": 3.05,
+        "mean_frames": 33.1
+      },
+      {
+        "loss_pct": 15.0,
+        "trials": 150,
+        "successes": 149,
+        "success_rate_pct": 99.33,
+        "median_ms": 600.0,
+        "p95_ms": 720.0,
+        "mean_retries": 5.3,
+        "mean_frames": 35.3
+      },
+      {
+        "loss_pct": 20.0,
+        "trials": 150,
+        "successes": 142,
+        "success_rate_pct": 94.67,
+        "median_ms": 660.0,
+        "p95_ms": 838.5,
+        "mean_retries": 7.32,
+        "mean_frames": 37.3
+      }
+    ],
+    "mtu_64": [
+      {
+        "loss_pct": 0.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 180.0,
+        "p95_ms": 180.0,
+        "mean_retries": 0.0,
+        "mean_frames": 12.0
+      },
+      {
+        "loss_pct": 2.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 180.0,
+        "p95_ms": 210.0,
+        "mean_retries": 0.25,
+        "mean_frames": 12.3
+      },
+      {
+        "loss_pct": 5.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 180.0,
+        "p95_ms": 240.0,
+        "mean_retries": 0.57,
+        "mean_frames": 12.6
+      },
+      {
+        "loss_pct": 10.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 210.0,
+        "p95_ms": 300.0,
+        "mean_retries": 1.31,
+        "mean_frames": 13.3
+      },
+      {
+        "loss_pct": 15.0,
+        "trials": 150,
+        "successes": 146,
+        "success_rate_pct": 97.33,
+        "median_ms": 240.0,
+        "p95_ms": 330.0,
+        "mean_retries": 2.0,
+        "mean_frames": 14.0
+      },
+      {
+        "loss_pct": 20.0,
+        "trials": 150,
+        "successes": 146,
+        "success_rate_pct": 97.33,
+        "median_ms": 270.0,
+        "p95_ms": 390.0,
+        "mean_retries": 3.1,
+        "mean_frames": 15.1
+      }
+    ],
+    "mtu_247": [
+      {
+        "loss_pct": 0.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 150.0,
+        "p95_ms": 150.0,
+        "mean_retries": 0.0,
+        "mean_frames": 10.0
+      },
+      {
+        "loss_pct": 2.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 150.0,
+        "p95_ms": 180.0,
+        "mean_retries": 0.16,
+        "mean_frames": 10.2
+      },
+      {
+        "loss_pct": 5.0,
+        "trials": 150,
+        "successes": 150,
+        "success_rate_pct": 100.0,
+        "median_ms": 150.0,
+        "p95_ms": 210.0,
+        "mean_retries": 0.51,
+        "mean_frames": 10.5
+      },
+      {
+        "loss_pct": 10.0,
+        "trials": 150,
+        "successes": 149,
+        "success_rate_pct": 99.33,
+        "median_ms": 180.0,
+        "p95_ms": 240.0,
+        "mean_retries": 1.01,
+        "mean_frames": 11.0
+      },
+      {
+        "loss_pct": 15.0,
+        "trials": 150,
+        "successes": 149,
+        "success_rate_pct": 99.33,
+        "median_ms": 180.0,
+        "p95_ms": 270.0,
+        "mean_retries": 1.83,
+        "mean_frames": 11.8
+      },
+      {
+        "loss_pct": 20.0,
+        "trials": 150,
+        "successes": 148,
+        "success_rate_pct": 98.67,
+        "median_ms": 240.0,
+        "p95_ms": 319.5,
+        "mean_retries": 2.64,
+        "mean_frames": 12.6
+      }
+    ]
+  },
+  "gatt_fuzz": {
+    "total_frames": 60000,
+    "rejected_frames": 59999,
+    "accepted_valid": 1,
+    "unsafe_accepts": 0,
+    "crashes": 0
+  },
+  "footprint": {
+    "modules": [
+      {
+        "module": "ble_crypto",
+        "text_bytes": 10045,
+        "rodata_bytes": 708,
+        "data_bytes": 0,
+        "bss_bytes": 0,
+        "static_ram_bytes": 0
+      },
+      {
+        "module": "ble_storage",
+        "text_bytes": 635,
+        "rodata_bytes": 0,
+        "data_bytes": 0,
+        "bss_bytes": 0,
+        "static_ram_bytes": 852
+      },
+      {
+        "module": "ble_gatt",
+        "text_bytes": 2325,
+        "rodata_bytes": 8,
+        "data_bytes": 0,
+        "bss_bytes": 0,
+        "static_ram_bytes": 980
+      },
+      {
+        "module": "ble_commissioning",
+        "text_bytes": 7937,
+        "rodata_bytes": 116,
+        "data_bytes": 0,
+        "bss_bytes": 0,
+        "static_ram_bytes": 664
+      },
+      {
+        "module": "ble_control",
+        "text_bytes": 3496,
+        "rodata_bytes": 14,
+        "data_bytes": 0,
+        "bss_bytes": 0,
+        "static_ram_bytes": 56
+      }
+    ],
+    "total_text_bytes": 24438,
+    "total_rodata_bytes": 846,
+    "total_static_ram_bytes": 2552,
+    "heap_symbols": 0
+  },
+  "crypto_latency_host": {
+    "host_only_note": "Measured on host x86_64 CPU via ctypes into libble_prov.so (-O2); not MCU-measured.",
+    "x25519_us": 861.22,
+    "pake_step_us": 2017.41,
+    "hkdf_us": 4.91,
+    "aes_ccm_64b_us": 5.85,
+    "full_comm_crypto_us": 9266.21,
+    "session_resume_us": 11.0
+  }
+}
